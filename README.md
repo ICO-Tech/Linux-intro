@@ -36,8 +36,20 @@ Here, I executed the sudo apt update and sudo apt upgrade commands on my local U
 ```
 ![](./img/5.sudo_update.png)
 
-## sudo install tree
+## sudo install tree command
 ```
 Here, I used the command sudo apt install tree to install the tree utility on my Ubuntu system. This tool allows me to visually display the directory structure of files and folders in a hierarchical tree format, making it easier to navigate and manage the file system.
 ```
 ![](./img/6.install_tree.png)
+
+## git status command
+```
+Here, I first ran the git status command to check the current state of the repository and identify any changes that had been made. Next, I used git add . to stage all modified and newly added files, preparing them for a commit. Finally, I executed the git commit -m "message" command to save these changes to the local repository with a descriptive message documenting the updates.
+```
+![](./img/7.git-status.png)
+
+## git push cammand
+```
+Here, I used the git push command to upload and synchronize my finalized and committed changes from my local repository to the remote repository on GitHub, ensuring that the latest version of my work was safely stored and accessible remotely.
+```
+![](./img/8.push.png)
